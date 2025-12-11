@@ -1,0 +1,67 @@
+body {
+    font-family: "Montserrat", sans-serif;
+    background-color: #f5f5f5;
+}
+
+.container {
+    width: 500px;
+    background: #fff;
+    padding: 20px;
+    margin: 40px auto;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0 10px;
+    border-radius: 5px;
+    border: 1px solid #aaa;
+}
+
+button {
+    font-family: "Montserrat", sans-serif;
+    padding: 8px 12px;
+    background: #2a8ff7;
+    border: none;
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #186cd3;
+}
+
+.danger {
+    background: #d64343;
+    margin-top: 15px;
+    width: 100%;
+}
+
+.danger:hover {
+    background: #b83131;
+}
+
+ul li {
+    background: #e8e8e8;
+    padding: 10px;
+    margin-top: 8px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn-small {
+    margin-left: 5px;
+    padding: 4px 6px;
+    font-size: 12px;
+    border-radius: 4px;
+}
+
+.placeholder {
+    font-family: "Montserrat", sans-serif;
+    font-size: 11px;
+}
